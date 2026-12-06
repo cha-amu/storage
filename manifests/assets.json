@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T08:36:07.103Z",
+  "generatedAt": "2026-12-06T05:32:46.048Z",
   "assets": [
     {
       "id": "asset:assets/files/2026/aquacycle/AquaCycle-0.2.0-Windows-x64--게임+AquaCycle+Windows+다운로드--분할압축_두_파일을_같이_받아주세요.zip",
@@ -1100,6 +1100,1146 @@
       "size": 87488,
       "updatedAt": "2026-10-27T13:43:42.512Z",
       "metadataPath": "assets/images/2026/almost-a-tower/056-마당-배경.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/057-나무-상자.webp",
+      "path": "assets/images/2026/almost-a-tower/057-나무-상자.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/057-나무-상자.webp",
+      "kind": "image",
+      "fileName": "057-나무-상자.webp",
+      "title": "나무 상자",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 124616,
+      "updatedAt": "2026-12-06T05:32:14.810Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/057-나무-상자.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/058-페인트-통.webp",
+      "path": "assets/images/2026/almost-a-tower/058-페인트-통.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/058-페인트-통.webp",
+      "kind": "image",
+      "fileName": "058-페인트-통.webp",
+      "title": "페인트 통",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 122538,
+      "updatedAt": "2026-12-06T05:32:14.810Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/058-페인트-통.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/059-종이-롤.webp",
+      "path": "assets/images/2026/almost-a-tower/059-종이-롤.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/059-종이-롤.webp",
+      "kind": "image",
+      "fileName": "059-종이-롤.webp",
+      "title": "종이 롤",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 136524,
+      "updatedAt": "2026-12-06T05:32:14.810Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/059-종이-롤.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/060-라바콘.webp",
+      "path": "assets/images/2026/almost-a-tower/060-라바콘.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/060-라바콘.webp",
+      "kind": "image",
+      "fileName": "060-라바콘.webp",
+      "title": "라바콘",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 129244,
+      "updatedAt": "2026-12-06T05:32:14.811Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/060-라바콘.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/061-바람-빠진-농구공.webp",
+      "path": "assets/images/2026/almost-a-tower/061-바람-빠진-농구공.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/061-바람-빠진-농구공.webp",
+      "kind": "image",
+      "fileName": "061-바람-빠진-농구공.webp",
+      "title": "바람 빠진 농구공",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 128120,
+      "updatedAt": "2026-12-06T05:32:14.811Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/061-바람-빠진-농구공.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/062-바람-빠진-럭비공.webp",
+      "path": "assets/images/2026/almost-a-tower/062-바람-빠진-럭비공.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/062-바람-빠진-럭비공.webp",
+      "kind": "image",
+      "fileName": "062-바람-빠진-럭비공.webp",
+      "title": "바람 빠진 럭비공",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 102084,
+      "updatedAt": "2026-12-06T05:32:14.811Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/062-바람-빠진-럭비공.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/063-바람-빠진-짐볼.webp",
+      "path": "assets/images/2026/almost-a-tower/063-바람-빠진-짐볼.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/063-바람-빠진-짐볼.webp",
+      "kind": "image",
+      "fileName": "063-바람-빠진-짐볼.webp",
+      "title": "바람 빠진 짐볼",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 110028,
+      "updatedAt": "2026-12-06T05:32:14.811Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/063-바람-빠진-짐볼.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/064-볼링공.webp",
+      "path": "assets/images/2026/almost-a-tower/064-볼링공.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/064-볼링공.webp",
+      "kind": "image",
+      "fileName": "064-볼링공.webp",
+      "title": "볼링공",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 239782,
+      "updatedAt": "2026-12-06T05:32:14.811Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/064-볼링공.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/065-메디신볼.webp",
+      "path": "assets/images/2026/almost-a-tower/065-메디신볼.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/065-메디신볼.webp",
+      "kind": "image",
+      "fileName": "065-메디신볼.webp",
+      "title": "메디신볼",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 225942,
+      "updatedAt": "2026-12-06T05:32:14.812Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/065-메디신볼.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/066-포환.webp",
+      "path": "assets/images/2026/almost-a-tower/066-포환.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/066-포환.webp",
+      "kind": "image",
+      "fileName": "066-포환.webp",
+      "title": "포환",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 236480,
+      "updatedAt": "2026-12-06T05:32:14.812Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/066-포환.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/067-당근.webp",
+      "path": "assets/images/2026/almost-a-tower/067-당근.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/067-당근.webp",
+      "kind": "image",
+      "fileName": "067-당근.webp",
+      "title": "당근",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "음식"
+      ],
+      "status": "visible",
+      "size": 60580,
+      "updatedAt": "2026-12-06T05:32:14.812Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/067-당근.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/068-굽은-당근.webp",
+      "path": "assets/images/2026/almost-a-tower/068-굽은-당근.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/068-굽은-당근.webp",
+      "kind": "image",
+      "fileName": "068-굽은-당근.webp",
+      "title": "굽은 당근",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "음식"
+      ],
+      "status": "visible",
+      "size": 61652,
+      "updatedAt": "2026-12-06T05:32:14.812Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/068-굽은-당근.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/069-무.webp",
+      "path": "assets/images/2026/almost-a-tower/069-무.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/069-무.webp",
+      "kind": "image",
+      "fileName": "069-무.webp",
+      "title": "무",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "음식"
+      ],
+      "status": "visible",
+      "size": 59890,
+      "updatedAt": "2026-12-06T05:32:14.812Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/069-무.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/070-고구마.webp",
+      "path": "assets/images/2026/almost-a-tower/070-고구마.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/070-고구마.webp",
+      "kind": "image",
+      "fileName": "070-고구마.webp",
+      "title": "고구마",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "음식"
+      ],
+      "status": "visible",
+      "size": 87978,
+      "updatedAt": "2026-12-06T05:32:14.813Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/070-고구마.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/071-감자.webp",
+      "path": "assets/images/2026/almost-a-tower/071-감자.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/071-감자.webp",
+      "kind": "image",
+      "fileName": "071-감자.webp",
+      "title": "감자",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "음식"
+      ],
+      "status": "visible",
+      "size": 138760,
+      "updatedAt": "2026-12-06T05:32:14.813Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/071-감자.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/072-양파.webp",
+      "path": "assets/images/2026/almost-a-tower/072-양파.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/072-양파.webp",
+      "kind": "image",
+      "fileName": "072-양파.webp",
+      "title": "양파",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "음식"
+      ],
+      "status": "visible",
+      "size": 194230,
+      "updatedAt": "2026-12-06T05:32:14.813Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/072-양파.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/073-땅콩호박.webp",
+      "path": "assets/images/2026/almost-a-tower/073-땅콩호박.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/073-땅콩호박.webp",
+      "kind": "image",
+      "fileName": "073-땅콩호박.webp",
+      "title": "땅콩호박",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "음식"
+      ],
+      "status": "visible",
+      "size": 88164,
+      "updatedAt": "2026-12-06T05:32:14.813Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/073-땅콩호박.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/074-가지.webp",
+      "path": "assets/images/2026/almost-a-tower/074-가지.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/074-가지.webp",
+      "kind": "image",
+      "fileName": "074-가지.webp",
+      "title": "가지",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "음식"
+      ],
+      "status": "visible",
+      "size": 104452,
+      "updatedAt": "2026-12-06T05:32:14.814Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/074-가지.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/075-오이.webp",
+      "path": "assets/images/2026/almost-a-tower/075-오이.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/075-오이.webp",
+      "kind": "image",
+      "fileName": "075-오이.webp",
+      "title": "오이",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "음식"
+      ],
+      "status": "visible",
+      "size": 73686,
+      "updatedAt": "2026-12-06T05:32:14.814Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/075-오이.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/076-옥수수.webp",
+      "path": "assets/images/2026/almost-a-tower/076-옥수수.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/076-옥수수.webp",
+      "kind": "image",
+      "fileName": "076-옥수수.webp",
+      "title": "옥수수",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "음식"
+      ],
+      "status": "visible",
+      "size": 73930,
+      "updatedAt": "2026-12-06T05:32:14.814Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/076-옥수수.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/077-고추.webp",
+      "path": "assets/images/2026/almost-a-tower/077-고추.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/077-고추.webp",
+      "kind": "image",
+      "fileName": "077-고추.webp",
+      "title": "고추",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "음식"
+      ],
+      "status": "visible",
+      "size": 52670,
+      "updatedAt": "2026-12-06T05:32:14.814Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/077-고추.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/078-새송이버섯.webp",
+      "path": "assets/images/2026/almost-a-tower/078-새송이버섯.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/078-새송이버섯.webp",
+      "kind": "image",
+      "fileName": "078-새송이버섯.webp",
+      "title": "새송이버섯",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "음식"
+      ],
+      "status": "visible",
+      "size": 57542,
+      "updatedAt": "2026-12-06T05:32:14.814Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/078-새송이버섯.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/079-소쿠리.webp",
+      "path": "assets/images/2026/almost-a-tower/079-소쿠리.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/079-소쿠리.webp",
+      "kind": "image",
+      "fileName": "079-소쿠리.webp",
+      "title": "소쿠리",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 74852,
+      "updatedAt": "2026-12-06T05:32:14.814Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/079-소쿠리.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/080-톱.webp",
+      "path": "assets/images/2026/almost-a-tower/080-톱.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/080-톱.webp",
+      "kind": "image",
+      "fileName": "080-톱.webp",
+      "title": "톱",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 58276,
+      "updatedAt": "2026-12-06T05:32:14.814Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/080-톱.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/081-손드릴.webp",
+      "path": "assets/images/2026/almost-a-tower/081-손드릴.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/081-손드릴.webp",
+      "kind": "image",
+      "fileName": "081-손드릴.webp",
+      "title": "손드릴",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 48030,
+      "updatedAt": "2026-12-06T05:32:14.815Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/081-손드릴.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/082-나무망치.webp",
+      "path": "assets/images/2026/almost-a-tower/082-나무망치.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/082-나무망치.webp",
+      "kind": "image",
+      "fileName": "082-나무망치.webp",
+      "title": "나무망치",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 80490,
+      "updatedAt": "2026-12-06T05:32:14.815Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/082-나무망치.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/083-끌.webp",
+      "path": "assets/images/2026/almost-a-tower/083-끌.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/083-끌.webp",
+      "kind": "image",
+      "fileName": "083-끌.webp",
+      "title": "끌",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 52400,
+      "updatedAt": "2026-12-06T05:32:14.815Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/083-끌.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/084-대패.webp",
+      "path": "assets/images/2026/almost-a-tower/084-대패.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/084-대패.webp",
+      "kind": "image",
+      "fileName": "084-대패.webp",
+      "title": "대패",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 80622,
+      "updatedAt": "2026-12-06T05:32:14.815Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/084-대패.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/085-직각자.webp",
+      "path": "assets/images/2026/almost-a-tower/085-직각자.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/085-직각자.webp",
+      "kind": "image",
+      "fileName": "085-직각자.webp",
+      "title": "직각자",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 89116,
+      "updatedAt": "2026-12-06T05:32:14.815Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/085-직각자.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/086-목공풀.webp",
+      "path": "assets/images/2026/almost-a-tower/086-목공풀.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/086-목공풀.webp",
+      "kind": "image",
+      "fileName": "086-목공풀.webp",
+      "title": "목공풀",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 73028,
+      "updatedAt": "2026-12-06T05:32:14.815Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/086-목공풀.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/087-송곳.webp",
+      "path": "assets/images/2026/almost-a-tower/087-송곳.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/087-송곳.webp",
+      "kind": "image",
+      "fileName": "087-송곳.webp",
+      "title": "송곳",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 48894,
+      "updatedAt": "2026-12-06T05:32:14.815Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/087-송곳.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/088-다림추.webp",
+      "path": "assets/images/2026/almost-a-tower/088-다림추.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/088-다림추.webp",
+      "kind": "image",
+      "fileName": "088-다림추.webp",
+      "title": "다림추",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 76854,
+      "updatedAt": "2026-12-06T05:32:14.816Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/088-다림추.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/089-줄자.webp",
+      "path": "assets/images/2026/almost-a-tower/089-줄자.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/089-줄자.webp",
+      "kind": "image",
+      "fileName": "089-줄자.webp",
+      "title": "줄자",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 174976,
+      "updatedAt": "2026-12-06T05:32:14.816Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/089-줄자.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/090-도끼.webp",
+      "path": "assets/images/2026/almost-a-tower/090-도끼.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/090-도끼.webp",
+      "kind": "image",
+      "fileName": "090-도끼.webp",
+      "title": "도끼",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 47134,
+      "updatedAt": "2026-12-06T05:32:14.816Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/090-도끼.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/091-톱질-받침대.webp",
+      "path": "assets/images/2026/almost-a-tower/091-톱질-받침대.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/091-톱질-받침대.webp",
+      "kind": "image",
+      "fileName": "091-톱질-받침대.webp",
+      "title": "톱질 받침대",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 112154,
+      "updatedAt": "2026-12-06T05:32:14.816Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/091-톱질-받침대.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/092-숫돌-바퀴.webp",
+      "path": "assets/images/2026/almost-a-tower/092-숫돌-바퀴.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/092-숫돌-바퀴.webp",
+      "kind": "image",
+      "fileName": "092-숫돌-바퀴.webp",
+      "title": "숫돌 바퀴",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 245100,
+      "updatedAt": "2026-12-06T05:32:14.816Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/092-숫돌-바퀴.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/093-케이블-드럼.webp",
+      "path": "assets/images/2026/almost-a-tower/093-케이블-드럼.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/093-케이블-드럼.webp",
+      "kind": "image",
+      "fileName": "093-케이블-드럼.webp",
+      "title": "케이블 드럼",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 110650,
+      "updatedAt": "2026-12-06T05:32:14.817Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/093-케이블-드럼.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/094-노끈-뭉치.webp",
+      "path": "assets/images/2026/almost-a-tower/094-노끈-뭉치.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/094-노끈-뭉치.webp",
+      "kind": "image",
+      "fileName": "094-노끈-뭉치.webp",
+      "title": "노끈 뭉치",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 133088,
+      "updatedAt": "2026-12-06T05:32:14.817Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/094-노끈-뭉치.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/095-긴-통나무.webp",
+      "path": "assets/images/2026/almost-a-tower/095-긴-통나무.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/095-긴-통나무.webp",
+      "kind": "image",
+      "fileName": "095-긴-통나무.webp",
+      "title": "긴 통나무",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 82000,
+      "updatedAt": "2026-12-06T05:32:14.817Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/095-긴-통나무.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/096-통나무-토막.webp",
+      "path": "assets/images/2026/almost-a-tower/096-통나무-토막.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/096-통나무-토막.webp",
+      "kind": "image",
+      "fileName": "096-통나무-토막.webp",
+      "title": "통나무 토막",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 198154,
+      "updatedAt": "2026-12-06T05:32:14.817Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/096-통나무-토막.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/097-나무-원판.webp",
+      "path": "assets/images/2026/almost-a-tower/097-나무-원판.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/097-나무-원판.webp",
+      "kind": "image",
+      "fileName": "097-나무-원판.webp",
+      "title": "나무 원판",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 259288,
+      "updatedAt": "2026-12-06T05:32:14.817Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/097-나무-원판.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/098-반쪽-장작.webp",
+      "path": "assets/images/2026/almost-a-tower/098-반쪽-장작.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/098-반쪽-장작.webp",
+      "kind": "image",
+      "fileName": "098-반쪽-장작.webp",
+      "title": "반쪽 장작",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 114774,
+      "updatedAt": "2026-12-06T05:32:14.818Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/098-반쪽-장작.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/099-쪼갠-장작.webp",
+      "path": "assets/images/2026/almost-a-tower/099-쪼갠-장작.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/099-쪼갠-장작.webp",
+      "kind": "image",
+      "fileName": "099-쪼갠-장작.webp",
+      "title": "쪼갠 장작",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 232624,
+      "updatedAt": "2026-12-06T05:32:14.818Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/099-쪼갠-장작.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/100-그루터기.webp",
+      "path": "assets/images/2026/almost-a-tower/100-그루터기.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/100-그루터기.webp",
+      "kind": "image",
+      "fileName": "100-그루터기.webp",
+      "title": "그루터기",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 143888,
+      "updatedAt": "2026-12-06T05:32:14.818Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/100-그루터기.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/101-휜-나뭇가지.webp",
+      "path": "assets/images/2026/almost-a-tower/101-휜-나뭇가지.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/101-휜-나뭇가지.webp",
+      "kind": "image",
+      "fileName": "101-휜-나뭇가지.webp",
+      "title": "휜 나뭇가지",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 45538,
+      "updatedAt": "2026-12-06T05:32:14.818Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/101-휜-나뭇가지.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/102-가는-막대.webp",
+      "path": "assets/images/2026/almost-a-tower/102-가는-막대.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/102-가는-막대.webp",
+      "kind": "image",
+      "fileName": "102-가는-막대.webp",
+      "title": "가는 막대",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 28148,
+      "updatedAt": "2026-12-06T05:32:14.818Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/102-가는-막대.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/103-나무껍질.webp",
+      "path": "assets/images/2026/almost-a-tower/103-나무껍질.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/103-나무껍질.webp",
+      "kind": "image",
+      "fileName": "103-나무껍질.webp",
+      "title": "나무껍질",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 60630,
+      "updatedAt": "2026-12-06T05:32:14.819Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/103-나무껍질.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/104-불쏘시개-묶음.webp",
+      "path": "assets/images/2026/almost-a-tower/104-불쏘시개-묶음.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/104-불쏘시개-묶음.webp",
+      "kind": "image",
+      "fileName": "104-불쏘시개-묶음.webp",
+      "title": "불쏘시개 묶음",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 88170,
+      "updatedAt": "2026-12-06T05:32:14.819Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/104-불쏘시개-묶음.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/105-솔방울.webp",
+      "path": "assets/images/2026/almost-a-tower/105-솔방울.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/105-솔방울.webp",
+      "kind": "image",
+      "fileName": "105-솔방울.webp",
+      "title": "솔방울",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "사물"
+      ],
+      "status": "visible",
+      "size": 143928,
+      "updatedAt": "2026-12-06T05:32:14.819Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/105-솔방울.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/106-여기-이모트.webp",
+      "path": "assets/images/2026/almost-a-tower/106-여기-이모트.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/106-여기-이모트.webp",
+      "kind": "image",
+      "fileName": "106-여기-이모트.webp",
+      "title": "여기 이모트",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "이모트"
+      ],
+      "status": "visible",
+      "size": 16602,
+      "updatedAt": "2026-12-06T05:32:14.819Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/106-여기-이모트.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/107-그래-이모트.webp",
+      "path": "assets/images/2026/almost-a-tower/107-그래-이모트.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/107-그래-이모트.webp",
+      "kind": "image",
+      "fileName": "107-그래-이모트.webp",
+      "title": "그래 이모트",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "이모트"
+      ],
+      "status": "visible",
+      "size": 26842,
+      "updatedAt": "2026-12-06T05:32:14.819Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/107-그래-이모트.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/108-안-돼-이모트.webp",
+      "path": "assets/images/2026/almost-a-tower/108-안-돼-이모트.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/108-안-돼-이모트.webp",
+      "kind": "image",
+      "fileName": "108-안-돼-이모트.webp",
+      "title": "안 돼 이모트",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "이모트"
+      ],
+      "status": "visible",
+      "size": 31656,
+      "updatedAt": "2026-12-06T05:32:14.819Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/108-안-돼-이모트.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/109-빨리-이모트.webp",
+      "path": "assets/images/2026/almost-a-tower/109-빨리-이모트.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/109-빨리-이모트.webp",
+      "kind": "image",
+      "fileName": "109-빨리-이모트.webp",
+      "title": "빨리 이모트",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "이모트"
+      ],
+      "status": "visible",
+      "size": 21676,
+      "updatedAt": "2026-12-06T05:32:14.819Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/109-빨리-이모트.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/110-다시-이모트.webp",
+      "path": "assets/images/2026/almost-a-tower/110-다시-이모트.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/110-다시-이모트.webp",
+      "kind": "image",
+      "fileName": "110-다시-이모트.webp",
+      "title": "다시 이모트",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "이모트"
+      ],
+      "status": "visible",
+      "size": 26586,
+      "updatedAt": "2026-12-06T05:32:14.819Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/110-다시-이모트.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/111-좋아-이모트.webp",
+      "path": "assets/images/2026/almost-a-tower/111-좋아-이모트.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/111-좋아-이모트.webp",
+      "kind": "image",
+      "fileName": "111-좋아-이모트.webp",
+      "title": "좋아 이모트",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "이모트"
+      ],
+      "status": "visible",
+      "size": 20412,
+      "updatedAt": "2026-12-06T05:32:14.819Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/111-좋아-이모트.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/112-하트-이모트.webp",
+      "path": "assets/images/2026/almost-a-tower/112-하트-이모트.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/112-하트-이모트.webp",
+      "kind": "image",
+      "fileName": "112-하트-이모트.webp",
+      "title": "하트 이모트",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "이모트"
+      ],
+      "status": "visible",
+      "size": 23748,
+      "updatedAt": "2026-12-06T05:32:14.820Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/112-하트-이모트.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/113-ㅋㅋ-이모트.webp",
+      "path": "assets/images/2026/almost-a-tower/113-ㅋㅋ-이모트.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/113-ㅋㅋ-이모트.webp",
+      "kind": "image",
+      "fileName": "113-ㅋㅋ-이모트.webp",
+      "title": "ㅋㅋ 이모트",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "이모트"
+      ],
+      "status": "visible",
+      "size": 25666,
+      "updatedAt": "2026-12-06T05:32:14.820Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/113-ㅋㅋ-이모트.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/114-ㅠㅠ-이모트.webp",
+      "path": "assets/images/2026/almost-a-tower/114-ㅠㅠ-이모트.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/114-ㅠㅠ-이모트.webp",
+      "kind": "image",
+      "fileName": "114-ㅠㅠ-이모트.webp",
+      "title": "ㅠㅠ 이모트",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "이모트"
+      ],
+      "status": "visible",
+      "size": 25354,
+      "updatedAt": "2026-12-06T05:32:14.820Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/114-ㅠㅠ-이모트.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/115-화남-이모트.webp",
+      "path": "assets/images/2026/almost-a-tower/115-화남-이모트.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/115-화남-이모트.webp",
+      "kind": "image",
+      "fileName": "115-화남-이모트.webp",
+      "title": "화남 이모트",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "이모트"
+      ],
+      "status": "visible",
+      "size": 28872,
+      "updatedAt": "2026-12-06T05:32:14.820Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/115-화남-이모트.md",
+      "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
+      "markdownRootUrl": "https://blog.chaamu.net/storage"
+    },
+    {
+      "id": "asset:assets/images/2026/almost-a-tower/116-지쳤어-이모트.webp",
+      "path": "assets/images/2026/almost-a-tower/116-지쳤어-이모트.webp",
+      "url": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/116-지쳤어-이모트.webp",
+      "kind": "image",
+      "fileName": "116-지쳤어-이모트.webp",
+      "title": "지쳤어 이모트",
+      "tags": [
+        "이미지",
+        "공든탑",
+        "이모트"
+      ],
+      "status": "visible",
+      "size": 27166,
+      "updatedAt": "2026-12-06T05:32:14.820Z",
+      "metadataPath": "assets/images/2026/almost-a-tower/116-지쳤어-이모트.md",
       "markdownBaseUrl": "https://blog.chaamu.net/storage/assets/images/2026/almost-a-tower/",
       "markdownRootUrl": "https://blog.chaamu.net/storage"
     },
